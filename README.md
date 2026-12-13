@@ -1,16 +1,15 @@
-## Hi there 👋
+### Hi there, I'm David! 👋
 
-<!--
-**kayima909/kayima909** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a **Software Engineer** building the bridge between robust classical systems and the future of quantum computing.
+I architect enterprise backends with Java & Spring Boot, and build hybrid quantum-classical APIs with Qiskit & FastAPI.
 
-Here are some ideas to get you started:
+🛠️ **Classical Stack:** Java · Spring Boot · REST APIs · AI & Data Analytics
+⚛️ **Quantum Stack:** Qiskit · QAOA · Cost Hamiltonians · AerSimulator
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🔭 **My Quantum Projects:**
+- 🕵️‍♂️ [Quantum Fraud Detection](https://github.com/kayima909/quantum-fraud-detection) — QAOA Graph Partitioning (Max-Cut) to spot money laundering rings.
+- 📈 [Quantum Finance Portfolio](https://github.com/kayima909/quantum-finance-portfolio-optimizer) — Optimizing risk/reward using Cost Hamiltonians.
+- ✈️ [Quantum Aircraft Router](https://github.com/kayima909/quantum-aircraft-route-optimizer) — Hybrid quantum-classical API for flight optimization.
+
+📫 **Connect with me:**
+[LinkedIn](https://www.linkedin.com/in/kayima-david-0733981b5/)
