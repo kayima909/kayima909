@@ -1,4 +1,4 @@
-### Hi there, I'm Kayima David! 👋
+### Hi there, I am Kayima David! 👋
 
 I'm a **Software Engineer** building the bridge between robust classical systems and the future of quantum computing.
 I architect enterprise backends with Java & Spring Boot, and build hybrid quantum-classical APIs with Qiskit & FastAPI.
